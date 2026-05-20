@@ -1,0 +1,86 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .bgColor{
+            background-color:red;
+        }
+        .f24{
+            font-size:24px;
+        }
+
+        .color{
+            color:white;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <p id="para">This is a paragraph 1</p>
+        <p id="para2" class="bgColor f24">This is a <b>paragraph</b> 1</p>
+        <p>This is a paragraph 1</p>
+    </div>
+    <p>This is a paragraph 1</p>
+    <p>This is a paragraph 1</p>
+    <script>
+        const para = document.querySelector("#para2")
+        console.log(para.innerText);
+        console.log(para.innerHTML);
+        console.log(para.textContent);
+
+        para.innerHTML = "New <b>paragraph</b> text";
+        para.setAttribute("class","bgColor");
+        console.log(para.getAttribute("id"))
+
+        para.align="right";
+        para.style="color:red;font-size:24px";
+        para.style.color = "red";
+        para.style.fontSize = "24px";
+
+        para.setAttribute("class","bgColor");
+        para.setAttribute("class","f24")
+
+        para.className = "bgColor";
+        para.className = "f24"
+        console.log(para.className);
+        console.log(para.classList)
+
+        para.classList.add("color");
+        para.classList.remove("f24")
+        para.classList.toggle("color");
+
+        console.log(para.className)
+        para.className = "color"
+
+    </script>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Limit Textarea</title>
+</head>
+<body>
+
+    <button>Click me!</button>
+    <textarea id="myText"></textarea>
+
+    <script>
+        const textarea = document.querySelector("#myText");
+
+        textarea.addEventListener("input", function () {
+            if (textarea.value.length > 20) {
+                textarea.value = textarea.value.substring(0, 20);
+            }
+        });
+    </script>
+
+</body>
+</html>
